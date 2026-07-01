@@ -1,0 +1,426 @@
+{
+  "users": [
+    {
+      "id": "admin",
+      "username": "admin",
+      "email": "admin@ethiobooks.com",
+      "passwordHash": "ee2f0994affb36b770e6e04802cefef7d8ae921971162b68ae9cfda3e7dc09c8b1b02aec0d4b4df2f39765623450f9ebce5c11a111907fac2c8005d069e51930",
+      "salt": "299c02d672aa75befd17ee283300dd6a",
+      "role": "admin",
+      "language": "en",
+      "createdAt": "2026-06-30T23:30:02.290Z"
+    },
+    {
+      "id": "user",
+      "username": "eleni",
+      "email": "eleni@ethiobooks.com",
+      "passwordHash": "88880a36c29a01e3e7109883eefa2af1023faa43249e252df36dfd18518161caf09f7a1f65afe31c72d238ebb02fe19ec5e8629e846c64f72292502777c9cb2b",
+      "salt": "f452006b3f69e304c2b31af0638bc694",
+      "role": "user",
+      "language": "am",
+      "createdAt": "2026-06-30T23:30:02.291Z"
+    }
+  ],
+  "books": [
+    {
+      "id": "fikir-eske-mekabir",
+      "title": "Love Unto Crypt (Fikir Eske Mekabir)",
+      "titleAm": "ፍቅር እስከ መቃብር",
+      "author": "Haddis Alemayehu",
+      "authorId": "haddis",
+      "language": "am",
+      "category": "Fiction",
+      "categoryId": "fiction",
+      "coverImage": "https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&q=80&w=400",
+      "description": "Fikir Eske Mekabir is a famous Amharic novel. It portrays the rigid social stratification, feudal system, and tragic love story in early 20th century Ethiopia.",
+      "descriptionAm": "ፍቅር እስከ መቃብር በሀዲስ አለማየሁ የተፃፈ ታዋቂ የአማርኛ ልብወለድ ነው። በሀያኛው ክፍለ ዘመን መጀመሪያ ላይ በነበረው የኢትዮጵያ ባላባታዊ ስርአት፣ የክፍል መደቦች ክፍፍል እና አሳዛኝ የፍቅር ታሪክ ዙሪያ ያጠነጥናል።",
+      "pages": 382,
+      "publicationYear": 1966,
+      "publisher": "Berhanena Selam Printing Press",
+      "ISBN": "978-1544947950",
+      "rating": 4.8,
+      "reviewCount": 3,
+      "tags": [
+        "Classic",
+        "Feudalism",
+        "Romance",
+        "Drama",
+        "Ethiopia"
+      ],
+      "readOnlineLink": "https://archive.org/details/fikireskemekabir",
+      "purchaseLink": "https://www.amazon.com/dp/1544947950",
+      "source": "Internet Archive",
+      "licenseType": "Public Domain / Educational Share",
+      "availability": "available",
+      "views": 1252,
+      "downloads": 340
+    },
+    {
+      "id": "esat-woy-abebe",
+      "title": "Fire or Flower (Esat woy Abebe)",
+      "titleAm": "እሳት ወይ አበባ",
+      "author": "Tsegaye Gabre-Medhin",
+      "authorId": "tsegaye",
+      "language": "am",
+      "category": "Poetry",
+      "categoryId": "poetry",
+      "coverImage": "https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&q=80&w=400",
+      "description": "Esat woy Abebe is an incredible anthology of philosophical and emotional poetry written by Laureate Tsegaye Gabre-Medhin.",
+      "descriptionAm": "እሳት ወይ አበባ በሎሬት ጸጋዬ ገብረ መድኅን የተፃፈ ጥልቅ ፍልስፍናዊ እና ስሜታዊ ግጥሞችን የያዘ ምርጥ የስብስብ መድብል ነው።",
+      "pages": 144,
+      "publicationYear": 1973,
+      "publisher": "Kuraz Publishing",
+      "ISBN": "978-1512820794",
+      "rating": 4.9,
+      "reviewCount": 2,
+      "tags": [
+        "Poetry",
+        "Philosophy",
+        "Laureate",
+        "Classic",
+        "Heritage"
+      ],
+      "readOnlineLink": "https://archive.org/details/esat-woy-abebe",
+      "purchaseLink": "https://www.amazon.com",
+      "source": "Internet Archive",
+      "licenseType": "Educational Reference",
+      "availability": "available",
+      "views": 890,
+      "downloads": 190
+    },
+    {
+      "id": "pride-and-prejudice",
+      "title": "Pride and Prejudice",
+      "titleAm": "ኩራትና ቅድመ-ፍርድ (ትርጉም)",
+      "author": "Jane Austen",
+      "authorId": "gutenberg_authors",
+      "language": "en",
+      "category": "Fiction",
+      "categoryId": "fiction",
+      "coverImage": "https://images.unsplash.com/photo-1543002588-bfa74002ed7e?auto=format&fit=crop&q=80&w=400",
+      "description": "A romantic masterpiece of manners, following the turbulent relationship between Elizabeth Bennet and Fitzwilliam Darcy.",
+      "descriptionAm": "በኤልሳቤጥ ቤኔት እና በፊዝዊሊያም ዳርሲ መካከል ያለውን ማዕበል የበዛበት ግንኙነት የሚከታተል የባህሪዎች እና የፍቅር ድንቅ ስራ።",
+      "pages": 284,
+      "publicationYear": 1813,
+      "publisher": "T. Egerton",
+      "ISBN": "978-0141439517",
+      "rating": 4.7,
+      "reviewCount": 1,
+      "tags": [
+        "Romance",
+        "Classics",
+        "Society",
+        "British"
+      ],
+      "readOnlineLink": "https://www.gutenberg.org/files/1342/1342-h/1342-h.htm",
+      "purchaseLink": "https://www.gutenberg.org/ebooks/1342",
+      "source": "Project Gutenberg",
+      "licenseType": "Gutenberg License (Public Domain)",
+      "availability": "available",
+      "views": 1540,
+      "downloads": 980
+    },
+    {
+      "id": "alice-in-wonderland",
+      "title": "Alice's Adventures in Wonderland",
+      "titleAm": "አሊስ በድንቅ ምድር",
+      "author": "Lewis Carroll",
+      "authorId": "gutenberg_authors",
+      "language": "en",
+      "category": "Fiction",
+      "categoryId": "fiction",
+      "coverImage": "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&q=80&w=400",
+      "description": "Alice falls down a rabbit hole into a fantasy world populated by peculiar, anthropomorphic creatures.",
+      "descriptionAm": "አሊስ በተባለችው ታዳጊ አማካኝነት ጥንቸል ጉድጓድ ውስጥ በመግባት እንግዳ ፍጥረታት ወደሞሉባት አስገራሚ ምናባዊ አለም ውስጥ የምታደርገው ጉዞ።",
+      "pages": 120,
+      "publicationYear": 1865,
+      "publisher": "Macmillan",
+      "ISBN": "978-0192738295",
+      "rating": 4.5,
+      "reviewCount": 1,
+      "tags": [
+        "Fantasy",
+        "Children",
+        "Adventure",
+        "British"
+      ],
+      "readOnlineLink": "https://www.gutenberg.org/files/11/11-h/11-h.htm",
+      "purchaseLink": "https://www.gutenberg.org/ebooks/11",
+      "source": "Project Gutenberg",
+      "licenseType": "Gutenberg License (Public Domain)",
+      "availability": "available",
+      "views": 670,
+      "downloads": 320
+    },
+    {
+      "id": "kebra-nagast",
+      "title": "The Kebra Nagast (The Glory of Kings)",
+      "titleAm": "ክብረ ነገሥት",
+      "author": "Classic Authors Collection",
+      "authorId": "gutenberg_authors",
+      "language": "bilingual",
+      "category": "History & Heritage",
+      "categoryId": "history",
+      "coverImage": "https://images.unsplash.com/photo-1461360370896-922624d12aa1?auto=format&fit=crop&q=80&w=400",
+      "description": "The Kebra Nagast is an account of how the Queen of Sheba met King Solomon, and how the Ark of the Covenant was brought to Ethiopia.",
+      "descriptionAm": "ክብረ ነገሥት የንግሥተ ሳባና የንጉሥ ሰሎሞንን ታሪክ እንዲሁም ታቦተ ጽዮን እንዴት ወደ ኢትዮጵያ እንደመጣች የሚዘግብ ታላቅ ታሪካዊ ሰነድ ነው።",
+      "pages": 320,
+      "publicationYear": 1321,
+      "publisher": "Traditional Ethiopian Scribes",
+      "ISBN": "978-1544948000",
+      "rating": 4.9,
+      "reviewCount": 2,
+      "tags": [
+        "Heritage",
+        "History",
+        "Ethiopic",
+        "Solomonic",
+        "Sacred"
+      ],
+      "readOnlineLink": "https://archive.org/details/kebranagastglory00budg_0",
+      "purchaseLink": "https://www.amazon.com",
+      "source": "Internet Archive",
+      "licenseType": "Public Domain / Historical Document",
+      "availability": "available",
+      "views": 2100,
+      "downloads": 710
+    },
+    {
+      "id": "frankenstein",
+      "title": "Frankenstein; Or, The Modern Prometheus",
+      "titleAm": "ፍራንከንስታይን",
+      "author": "Mary Wollstonecraft Shelley",
+      "authorId": "gutenberg_authors",
+      "language": "en",
+      "category": "Fiction",
+      "categoryId": "fiction",
+      "coverImage": "https://images.unsplash.com/photo-1605335446077-e854fa135cd2?auto=format&fit=crop&q=80&w=400",
+      "description": "The classic tale of Victor Frankenstein, a brilliant but unorthodox scientist who creates a sapient creature in an unorthodox scientific experiment.",
+      "descriptionAm": "በሳይንሳዊ ሙከራ ፍጡርን ስለፈጠረው ስለምሁሩ ቪክቶር ፍራንከንስታይን የሚተርክ የሳይንስ ልብወለድ።",
+      "pages": 280,
+      "publicationYear": 1818,
+      "publisher": "Lackington, Hughes, Harding, Mavor & Jones",
+      "ISBN": "978-0486282114",
+      "rating": 4.8,
+      "reviewCount": 3,
+      "tags": [
+        "Horror",
+        "Science Fiction",
+        "Classic",
+        "British"
+      ],
+      "readOnlineLink": "https://www.gutenberg.org/files/84/84-h/84-h.htm",
+      "purchaseLink": "https://www.gutenberg.org/ebooks/84",
+      "source": "Project Gutenberg",
+      "licenseType": "Gutenberg License (Public Domain)",
+      "availability": "available",
+      "views": 1850,
+      "downloads": 400
+    },
+    {
+      "id": "the-time-machine",
+      "title": "The Time Machine",
+      "titleAm": "የጊዜ ማሽን",
+      "author": "H. G. Wells",
+      "authorId": "gutenberg_authors",
+      "language": "en",
+      "category": "Science Fiction",
+      "categoryId": "fiction",
+      "coverImage": "https://images.unsplash.com/photo-1549479373-ba413bfbeddd?auto=format&fit=crop&q=80&w=400",
+      "description": "The Time Machine is a science fiction novella by H. G. Wells, generally credited with the popularization of the concept of time travel.",
+      "descriptionAm": "ስለ ጊዜ ጉዞ የሚተርክ የኤች ጂ ዌልስ ታዋቂ የሳይንስ ልብወለድ።",
+      "pages": 118,
+      "publicationYear": 1895,
+      "publisher": "William Heinemann",
+      "ISBN": "978-1544948001",
+      "rating": 4.6,
+      "reviewCount": 2,
+      "tags": [
+        "Sci-Fi",
+        "Time Travel",
+        "Classic",
+        "Adventure"
+      ],
+      "readOnlineLink": "https://www.gutenberg.org/files/35/35-h/35-h.htm",
+      "purchaseLink": "https://www.gutenberg.org/ebooks/35",
+      "source": "Project Gutenberg",
+      "licenseType": "Gutenberg License (Public Domain)",
+      "availability": "available",
+      "views": 1420,
+      "downloads": 320
+    },
+    {
+      "id": "moby-dick",
+      "title": "Moby Dick; Or, The Whale",
+      "titleAm": "ሞቢ ዲክ",
+      "author": "Herman Melville",
+      "authorId": "gutenberg_authors",
+      "language": "en",
+      "category": "Fiction",
+      "categoryId": "fiction",
+      "coverImage": "https://images.unsplash.com/photo-1518381831876-0bfda151cee5?auto=format&fit=crop&q=80&w=400",
+      "description": "The epic tale of the voyage of the whaling ship Pequod and its captain, Ahab, who relentlessly pursues the great white sperm whale, Moby Dick.",
+      "descriptionAm": "በካፒቴን አሃብ እና በሞቢ ዲክ የተሰኘው ታላቁ ነጭ አሳ ነባሪ መካከል ስላለው ፉክክር የሚተርክ።",
+      "pages": 720,
+      "publicationYear": 1851,
+      "publisher": "Harper & Brothers",
+      "ISBN": "978-1503280786",
+      "rating": 4.9,
+      "reviewCount": 4,
+      "tags": [
+        "Adventure",
+        "Classics",
+        "Marine",
+        "Epic"
+      ],
+      "readOnlineLink": "https://www.gutenberg.org/files/2701/2701-h/2701-h.htm",
+      "purchaseLink": "https://www.gutenberg.org/ebooks/2701",
+      "source": "Project Gutenberg",
+      "licenseType": "Gutenberg License (Public Domain)",
+      "availability": "available",
+      "views": 2902,
+      "downloads": 850
+    }
+  ],
+  "authors": [
+    {
+      "id": "haddis",
+      "name": "Haddis Alemayehu",
+      "nameAm": "ሀዲስ አለማየሁ",
+      "bio": "Haddis Alemayehu was an Ethiopian novelist and foreign minister. His novel Fikir Eske Mekabir is considered a classic of modern Ethiopian literature.",
+      "bioAm": "ክቡር ዶክተር ሀዲስ አለማየሁ ታዋቂ ኢትዮጵያዊ ደራሲና የውጭ ጉዳይ ሚኒስትር ነበሩ። ታላቁ የስነ-ጽሁፍ ስራቸው 'ፍቅር እስከ መቃብር' በዘመናዊ የኢትዮጵያ ስነ-ጽሁፍ ታሪክ ትልቅ ቦታ አለው።",
+      "image": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&q=80&w=300",
+      "birthYear": 1910,
+      "deathYear": 2003
+    },
+    {
+      "id": "tsegaye",
+      "name": "Tsegaye Gabre-Medhin",
+      "nameAm": "ጸጋዬ ገብረ መድኅን",
+      "bio": "Laureate Tsegaye Gabre-Medhin was an Ethiopian poet, playwright, and scholar who wrote extensively in both Amharic and English.",
+      "bioAm": "ሎሬት ጸጋዬ ገብረ መድኅን ታዋቂ ኢትዮጵያዊ ገጣሚ፣ ቴአትር ጸሐፊ እና ምሁር ነበሩ። በአማርኛና በኢንግሊዝኛ በርካታ ድንቅ ስራዎችን አበርክተዋል።",
+      "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=300",
+      "birthYear": 1936,
+      "deathYear": 2006
+    },
+    {
+      "id": "gutenberg_authors",
+      "name": "Classic Authors Collection",
+      "nameAm": "የጥንታዊያን ደራሲያን ስብስብ",
+      "bio": "A collective profiles of classic worldwide writers whose works are available in the public domain globally.",
+      "bioAm": "ስራዎቻቸው በአለም አቀፍ ደረጃ በነጻ የህዝብ ይዞታነት የሚገኙ ታዋቂ የአለም ጥንታዊያን ደራሲያን ስብስብ።",
+      "image": "https://images.unsplash.com/photo-1476617449553-07667a1c4ad3?auto=format&fit=crop&q=80&w=300",
+      "birthYear": 1800,
+      "deathYear": "Various"
+    }
+  ],
+  "categories": [
+    {
+      "id": "fiction",
+      "name": "Fiction",
+      "nameAm": "ልብ ወለድ",
+      "icon": "BookOpen"
+    },
+    {
+      "id": "history",
+      "name": "History & Heritage",
+      "nameAm": "ታሪክና ቅርስ",
+      "icon": "Milestone"
+    },
+    {
+      "id": "biography",
+      "name": "Biography",
+      "nameAm": "የሕይወት ታሪክ",
+      "icon": "User"
+    },
+    {
+      "id": "poetry",
+      "name": "Poetry",
+      "nameAm": "ግጥምና ቅኔ",
+      "icon": "PenTool"
+    },
+    {
+      "id": "philosophy",
+      "name": "Philosophy",
+      "nameAm": "ፍልስፍና",
+      "icon": "Lightbulb"
+    },
+    {
+      "id": "education",
+      "name": "Education",
+      "nameAm": "ትምህርት",
+      "icon": "GraduationCap"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "rev1",
+      "bookId": "fikir-eske-mekabir",
+      "bookTitle": "Love Unto Crypt (Fikir Eske Mekabir)",
+      "userId": "user",
+      "username": "eleni",
+      "rating": 5,
+      "comment": "This book is the absolute masterpiece of Ethiopian literature! The complex social analysis and character depth are unmatched.",
+      "createdAt": "2026-06-25T14:30:00Z",
+      "status": "approved"
+    },
+    {
+      "id": "rev2",
+      "bookId": "esat-woy-abebe",
+      "bookTitle": "Fire or Flower (Esat woy Abebe)",
+      "userId": "user",
+      "username": "eleni",
+      "rating": 5,
+      "comment": "Tsegaye Gabre-Medhin's grasp of language is phenomenal. Every poem touches the soul and sparks critical thinking.",
+      "createdAt": "2026-06-28T10:15:00Z",
+      "status": "approved"
+    },
+    {
+      "id": "rev3",
+      "bookId": "pride-and-prejudice",
+      "bookTitle": "Pride and Prejudice",
+      "userId": "user",
+      "username": "eleni",
+      "rating": 4,
+      "comment": "An enjoyable classic English novel. Darcy and Elizabeth's wit and dialogues are wonderful.",
+      "createdAt": "2026-06-29T16:45:00Z",
+      "status": "approved"
+    }
+  ],
+  "favorites": [
+    {
+      "userId": "user",
+      "bookId": "fikir-eske-mekabir"
+    },
+    {
+      "userId": "user",
+      "bookId": "kebra-nagast"
+    }
+  ],
+  "readingHistory": [
+    {
+      "userId": "user",
+      "bookId": "fikir-eske-mekabir",
+      "currentPage": 124,
+      "progress": 32,
+      "lastRead": "2026-06-30T10:00:00Z"
+    }
+  ],
+  "bookmarks": [
+    {
+      "id": "b1",
+      "userId": "user",
+      "bookId": "fikir-eske-mekabir",
+      "page": 124,
+      "note": "Beautiful description of the landscape",
+      "createdAt": "2026-06-30T10:01:00Z"
+    }
+  ],
+  "readingGoals": [
+    {
+      "userId": "user",
+      "year": 2026,
+      "targetBooks": 12
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "EthioBooks Digital Library",
+  "description": "A responsive, bilingual (Amharic & English) Digital Library and E-Book Platform for discovering, reviewing, and reading legally available Amharic and English literature.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
